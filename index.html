@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <title>Steam Shop Bot</title>
+    <link rel="stylesheet" type="text/css" href="./styles.css">
+</head>
+<body>
+    <header>
+        <h1>Steam Shop Bot</h1>
+        <p>Магазин Steam аккаунтов</p>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Добро пожаловать в Steam Shop Bot</h2>
+            <p>Автоматизированный магазин Steam аккаунтов в Telegram</p>
+            <a href="https://t.me/firstmyyu_bot" class="btn" target="_blank">Открыть бота</a>
+        </section>
+
+
+
+        <section class="features">
+            <h2>Возможности бота</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <h3>Автоматический магазин</h3>
+                    <p>Удобный интерфейс для выбора и покупки Steam аккаунтов</p>
+                </div>
+                <div class="feature">
+                    <h3>Множество способов оплаты</h3>
+                    <p>Поддержка различных платежных систем</p>
+                </div>
+                <div class="feature">
+                    <h3>Мгновенная доставка</h3>
+                    <p>Автоматическая отправка данных после оплаты</p>
+                </div>
+                <div class="feature">
+                    <h3>История покупок</h3>
+                    <p>Доступ к истории всех покупок</p>
+                </div>
+                <div class="feature">
+                    <h3>Безопасность</h3>
+                    <p>Защищенная система оплаты</p>
+                </div>
+                <div class="feature">
+                    <h3>Поддержка 24/7</h3>
+                    <p>Круглосуточная поддержка пользователей</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works">
+            <h2>Как работает бот</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Запустите бота</h3>
+                    <p>Нажмите кнопку "Открыть бота" или найдите @firstmyyu_bot в Telegram</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Выберите аккаунт</h3>
+                    <p>Нажмите "Магазин" и выберите нужный аккаунт из списка</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Оплатите покупку</h3>
+                    <p>Выберите удобный способ оплаты и совершите платеж</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Получите данные</h3>
+                    <p>Мгновенно получите логин и пароль от аккаунта</p>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="pricing">
+            <h2>Примеры цен</h2>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3>Базовые аккаунты</h3>
+                    <div class="price">от 300₽</div>
+                    <ul>
+                        <li>✓ Аккаунты с играми</li>
+                        <li>✓ Гарантия работоспособности</li>
+                        <li>✓ Мгновенная доставка</li>
+                    </ul>
+                    <button class="btn btn-small" onclick="showModal('Базовые аккаунты', 'от 300₽')">Подробнее</button>
+                </div>
+                <div class="price-card featured">
+                    <h3>Премиум аккаунты</h3>
+                    <div class="price">от 800₽</div>
+                    <ul>
+                        <li>✓ Редкие игры</li>
+                        <li>✓ Высокий уровень</li>
+                        <li>✓ Дополнительный контент</li>
+                    </ul>
+                    <button class="btn btn-small" onclick="showModal('Премиум аккаунты', 'от 800₽')">Подробнее</button>
+                </div>
+                <div class="price-card">
+                    <h3>VIP аккаунты</h3>
+                    <div class="price">от 1200₽</div>
+                    <ul>
+                        <li>✓ Коллекционные издания</li>
+                        <li>✓ Эксклюзивные предметы</li>
+                        <li>✓ Максимальная защита</li>
+                    </ul>
+                    <button class="btn btn-small" onclick="showModal('VIP аккаунты', 'от 1200₽')">Подробнее</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq">
+            <h2>Часто задаваемые вопросы</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Как работает оплата?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Мы поддерживаем различные способы оплаты: банковские карты, электронные кошельки, криптовалюты. После оплаты вы мгновенно получаете данные аккаунта.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Безопасно ли покупать аккаунты?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Да, все аккаунты проверены и гарантированно работают. Мы предоставляем полную поддержку и замену в случае проблем.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Можно ли вернуть деньги?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Да, мы предоставляем гарантию возврата средств в течение 24 часов, если аккаунт не работает.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Как быстро приходят данные?
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Данные аккаунта приходят мгновенно после подтверждения оплаты, обычно в течение 1-2 минут.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact">
+            <h2>Свяжитесь с нами</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Контактная информация</h3>
+                    <p><strong>Telegram поддержка:</strong> @yurezogure</p>
+                    <p><strong>FAQ и инструкции:</strong> Доступны прямо в боте</p>
+                    <p><strong>Время работы:</strong> 24/7 - бот работает круглосуточно</p>
+                    <button class="btn btn-secondary" onclick="showSupportModal()">Написать в поддержку</button>
+                </div>
+                <div class="contact-form">
+                    <h3>Остались вопросы?</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Ваше имя:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Сообщение:</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Модальное окно -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title">Подробная информация</h2>
+            <div id="modal-body">
+                <p>Здесь будет подробная информация о выбранном тарифе.</p>
+            </div>
+            <button class="btn" onclick="closeModal()">Закрыть</button>
+        </div>
+    </div>
+
+    <!-- Модальное окно поддержки -->
+    <div id="supportModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeSupportModal()">&times;</span>
+            <h2>Связаться с поддержкой</h2>
+            <div class="support-options">
+                <a href="https://t.me/yurezogure" class="btn" target="_blank">Telegram поддержка</a>
+                <a href="https://t.me/firstmyyu_bot" class="btn" target="_blank">Открыть бота</a>
+                <p>Или напишите нам на email: support@steamshopbot.com</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Steam Shop Bot. Все права защищены.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
